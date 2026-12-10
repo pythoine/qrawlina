@@ -1,0 +1,19 @@
+{
+  "id": "qrawlina",
+  "name": "Qrawlina",
+  "version": "0.3.5",
+  "publisher_id": "brunonlinespace",
+  "portable_command": ["main.py"],
+  "icon": "qrawlina/assets/hicolor/1024x1024/apps/qrawlina.png",
+  "description": "A lightweight same-site website crawler and file downloader.",
+  "repository": "https://github.com/pythoine/qrawlina",
+  "desktop_id": "io.github.brunonlinespace.qrawlina",
+  "appstream_id": "io.github.brunonlinespace.qrawlina",
+  "component_kind": "extension",
+  "capabilities": {
+    "routing": false,
+    "open": false,
+    "create": false
+  },
+  "extensions": []
+}
